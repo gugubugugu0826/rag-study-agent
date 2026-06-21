@@ -1,0 +1,66 @@
+RAG / Agent Environment Check Report
+Generated at: 2026-06-21 17:02:16
+Computer: ZEP_HONOR
+OS: Windows-10-10.0.26200-SP0
+Python executable: D:\AI_Study\conda_envs\rag-agent\python.exe
+Python version: 3.11.15
+Project path: D:\AI_Study\01_RAG_Agent_Project\rag-study-agent
+Conda env path: D:\AI_Study\conda_envs\rag-agent
+
+Summary: OK=44 WARNING=0 FAIL=1
+
+
+[Path]
+OK      Project directory        D:\AI_Study\01_RAG_Agent_Project\rag-study-agent
+OK      Current directory        D:\AI_Study\01_RAG_Agent_Project\rag-study-agent
+OK      Conda env directory      D:\AI_Study\conda_envs\rag-agent
+OK      Active CONDA_PREFIX      D:\AI_Study\conda_envs\rag-agent
+
+[Python]
+OK      Version                  3.11.15
+OK      Executable               D:\AI_Study\conda_envs\rag-agent\python.exe
+
+[Tool]
+OK      Python                   Python 3.11.15 (D:\AI_Study\conda_envs\rag-agent\python.EXE)
+OK      pip                      pip 26.1.1 from D:\AI_Study\conda_envs\rag-agent\Lib\site-packages\pip (python 3.11) (D:\AI_Study\conda_envs\rag-agent\Scripts\pip.EXE)
+OK      conda                    conda 25.11.1 (D:\Anaconda\condabin\conda.BAT)
+OK      git                      git version 2.54.0.windows.1 (D:\Git\cmd\git.EXE)
+OK      node                     v24.17.0 (D:\nodejs\node.EXE)
+OK      npm                      11.13.0 (D:\nodejs\npm.CMD)
+OK      docker                   Docker version 29.5.3, build d1c06ef (C:\Program Files\Docker\Docker\resources\bin\docker.EXE)
+OK      ollama                   ollama version is 0.30.10 (C:\Users\zepli\AppData\Local\Programs\Ollama\ollama.EXE)
+FAIL    redis-cli                redis-cli not found in PATH
+OK      mysql                    mysql  Ver 8.4.10 for Win64 on x86_64 (MySQL Community Server - GPL) (D:\MySQL\mysql-8.4.10\bin\mysql.EXE)
+OK      psql                     psql (PostgreSQL) 18.4 (D:\PostgreSQL\bin\psql.EXE)
+OK      mongod                   db version v8.3.4 (D:\Mongo\bin\mongod.EXE)
+OK      mongosh                  2.8.3 (D:\Mongo\mongosh\bin\mongosh.EXE)
+
+[Package]
+OK      langchain                import langchain
+OK      langgraph                import langgraph
+OK      chromadb                 import chromadb
+OK      faiss                    import faiss
+OK      streamlit                import streamlit
+OK      fastapi                  import fastapi
+OK      uvicorn                  import uvicorn
+OK      pypdf                    import pypdf
+OK      fitz                     import fitz
+OK      docx                     import docx
+OK      markdown                 import markdown
+OK      sentence_transformers    import sentence_transformers
+OK      tiktoken                 import tiktoken
+OK      pandas                   import pandas
+OK      numpy                    import numpy
+OK      sklearn                  import sklearn
+OK      dotenv                   import dotenv
+OK      requests                 import requests
+OK      rich                     import rich
+OK      tqdm                     import tqdm
+OK      jupyter                  import jupyter
+
+[Port]
+OK      Ollama                   127.0.0.1:11434 is open
+OK      Redis                    127.0.0.1:6379 is open
+OK      MySQL                    127.0.0.1:3306 is open
+OK      PostgreSQL               127.0.0.1:5432 is open
+OK      MongoDB                  127.0.0.1:27017 is open
